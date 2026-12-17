@@ -6,7 +6,7 @@
     "use_leap_hours": true,
     "note": "PPA FV computed from OMIP yearly forwards; mid-year discounting; tail extrapolation for missing last point.",
     "format": "data[date] = {PPA_ES:{5Y,7Y,10Y}, PPA_PT:{5Y,7Y,10Y}}",
-    "updated_at": "2026-12-16T01:27:47Z"
+    "updated_at": "2026-12-17T11:51:09Z"
   },
   "data": {
     "2025-01-01": {
@@ -8491,6 +8491,18 @@
         "5Y": 74.28,
         "7Y": 70.18,
         "10Y": 66.64
+      }
+    },
+    "2026-12-16": {
+      "PPA_ES": {
+        "5Y": 71.95,
+        "7Y": 68.31,
+        "10Y": 65.11
+      },
+      "PPA_PT": {
+        "5Y": 72.66,
+        "7Y": 68.97,
+        "10Y": 65.73
       }
     }
   }
